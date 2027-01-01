@@ -2,6 +2,8 @@
 
 An end-to-end NLP machine learning web app that classifies news headlines and articles as **Real** or **Fake** using TF-IDF vectorization and a **Linear SVM** classifier.
 
+**Live Demo:** [https://shadow234hero-fake-news-detection-using-machine-lear-app-uumtgs.streamlit.app/](https://shadow234hero-fake-news-detection-using-machine-lear-app-uumtgs.streamlit.app/)
+
 ## Features
 - **Wire-Dateline Cleanup:** Strips URLs, HTML, digits, stopwords, and source datelines (`Reuters`, `AP`, `AFP`, `UPI`) to reduce source leakage.
 - **Model Explainability:** Displays the top token-level TF-IDF drivers pushing each prediction toward Real or Fake directly from the `LinearSVC` weights.
@@ -38,7 +40,7 @@ Results from `notebook/train_model.ipynb`:
 
 ## Run Locally
 ```bash
-git clone https://github.com/Shadow234Hero/Fake-News-Detection-using-Machine-Learning-.git
+git clone [https://github.com/Shadow234Hero/Fake-News-Detection-using-Machine-Learning-.git](https://github.com/Shadow234Hero/Fake-News-Detection-using-Machine-Learning-.git)
 cd Fake-News-Detection-using-Machine-Learning-
 pip install -r requirements.txt
 streamlit run app.py
