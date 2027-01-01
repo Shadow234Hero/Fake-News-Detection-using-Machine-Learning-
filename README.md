@@ -38,7 +38,7 @@ Results from `notebook/train_model.ipynb`:
 
 ## Run Locally
 ```bash
-git clone [https://github.com/Shadow234Hero/Fake-News-Detection-using-Machine-Learning-.git](https://github.com/Shadow234Hero/Fake-News-Detection-using-Machine-Learning-.git)
+git clone https://github.com/Shadow234Hero/Fake-News-Detection-using-Machine-Learning-.git
 cd Fake-News-Detection-using-Machine-Learning-
 pip install -r requirements.txt
 streamlit run app.py
